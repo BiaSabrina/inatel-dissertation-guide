@@ -8,7 +8,7 @@
 
 **Go from a `.zip` file to a PDF with your name on it.**
 
-**[⬇ Download the template (.zip)](../template/Inatel-Dissertation-Template.zip?raw=true)**
+**[Download the template (.zip)](../template/Inatel-Dissertation-Template.zip?raw=true)**
 
 According to its original notes, using the template is optional. You are responsible for checking that your text follows the program's guidelines, which are in the folder `Diretrizes`. The English cover and approval page are a translation, not an official version, so confirm that they are accepted.
 
