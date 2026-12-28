@@ -1,0 +1,36 @@
+\documentclass[11pt]{beamer}
+
+%%%%%%%% theme and color %%%%%%%%
+\mode<presentation> {
+\usetheme{Madrid}
+}
+
+\input{config.tex}
+
+%%%%%%%% title and subtitle %%%%%%%%
+\title[Writing Your Dissertation]{Writing Your Dissertation: From Research Question to Defense}
+
+%%%%%%%% authors %%%%%%%%
+\author[da Silva, B. S. C.]{
+Bianca Sabrina de Cássia da Silva \\
+\texttt{bianca.s@inatel.br}}
+
+%%%%%%%% link to the dissertation template %%%%%%%%
+% Paste the link between the braces of \gdef\templatelink{}.
+% While it is empty, nothing appears on the slides.
+\begingroup
+\catcode`\#=12
+\gdef\templatelink{}
+\endgroup
+
+\begin{document}
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+\tableofcontents
+\end{frame}
+
+\input{files/dissertation.tex}
+\end{document}

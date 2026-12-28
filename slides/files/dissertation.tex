@@ -1,0 +1,482 @@
+%%%%%%%% special class: the dissertation %%%%%%%%
+\section{What Is a Dissertation?}
+
+\begin{frame}{Paper vs. Dissertation}
+\centering
+\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}p{2.1cm}p{3.9cm}p{4.3cm}@{}}
+\toprule
+ & \textbf{Paper} & \textbf{Dissertation}\\
+\midrule
+Reader & Specialists in the topic & The committee and the next student\\
+Scope & One contribution & One question, fully explored\\
+Background & Only what is needed & Enough to follow the work alone\\
+Method & Compact & Complete, with your decisions\\
+Judged by & Reviewers, in writing & A committee, face to face\\
+\bottomrule
+\end{tabular}
+
+\bigskip
+\begin{beamerboxesrounded}[shadow=true]{}
+\centering A paper shows a \alert{result}. A dissertation shows a \alert{researcher}.
+\end{beamerboxesrounded}
+\end{frame}
+
+\begin{frame}{Dissertation or Thesis?}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{Master's: \textit{Dissertação}}
+\begin{itemize}
+\item Shows command of the topic and the method.
+\item The contribution can be modest, but it must be clear.
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Doctorate: \textit{Tese}}
+\begin{itemize}
+\item Shows an original contribution to the field.
+\item Defends a position with evidence.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\begin{alertblock}{Watch the translation}
+In the United States the names are usually the other way around: master's \textit{thesis} and doctoral \textit{dissertation}.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{The Golden Thread}
+\centering
+\begin{tikzpicture}[et/.style={draw, thick, rounded corners=2pt, fill=structure.fg!10, minimum width=2.55cm, minimum height=1.05cm, align=center, font=\small}, seta/.style={-{Latex[length=2.2mm]}, very thick, destaque}, node distance=0.75cm]
+\node[et] (p) {Problem};
+\node[et, right=of p] (g) {Gap};
+\node[et, right=of g, fill=destaque!18] (q) {\textbf{Question}};
+\node[et, below=1.1cm of q] (o) {Objectives};
+\node[et, left=of o] (m) {Method};
+\node[et, left=of m] (r) {Results};
+\node[et, below=1.1cm of r] (a) {\textbf{Answer}};
+\draw[seta] (p)--(g); \draw[seta] (g)--(q); \draw[seta] (q)--(o);
+\draw[seta] (o)--(m); \draw[seta] (m)--(r); \draw[seta] (r)--(a);
+\draw[seta, dashed] (a.east) -| ([xshift=0.55cm]q.east) -- (q.east);
+\node[font=\scriptsize\itshape, anchor=south] at ($(a.east)!0.5!([xshift=0.55cm]o.east |- a.east)$) {the last chapter answers the first one};
+\end{tikzpicture}
+
+\bigskip
+If you pull one end of the thread, the other end must move.
+\end{frame}
+
+\section{The Chapters, One by One}
+
+\begin{frame}{The Map of the Building}
+\centering
+\begin{tikzpicture}[camada/.style={draw, thick, fill=structure.fg!10, minimum height=0.74cm, text width=9.6cm, align=left, font=\small}, node distance=0.1cm]
+\node[camada, fill=gray!15] (a) {\textbf{Front matter:} abstract, lists, table of contents};
+\node[camada, below=of a] (b) {\textbf{1. Introduction:} why this question?};
+\node[camada, below=of b] (c) {\textbf{2. Background and Related Work:} what must we know?};
+\node[camada, below=of c] (d) {\textbf{3. Proposal and Method:} what did I do?};
+\node[camada, below=of d] (e) {\textbf{4. Results and Discussion:} what did I find?};
+\node[camada, below=of e] (f) {\textbf{5. Conclusion:} what is the answer?};
+\node[camada, below=of f, fill=gray!15] (g) {\textbf{Back matter:} references, appendices};
+\end{tikzpicture}
+
+\medskip
+{\footnotesize A common structure in engineering.
+\ifx\templatelink\empty
+Your program's template always comes first.
+\else
+See \href{\templatelink}{\color{destaque}\underline{Inatel's dissertation template}}.\\
+\texttt{Cap1}: introduction. \texttt{Cap2} and \texttt{Cap3}: body. \texttt{Cap4}: conclusion.
+\fi}
+\end{frame}
+
+\begin{frame}{Chapter 1: Introduction}
+\begin{itemize}
+\item[\textcolor{destaque}{\checkmark}] \textbf{Context and problem}
+\medskip
+\item[\textcolor{destaque}{\checkmark}] \textbf{Gap and research question}
+\medskip
+\item[\textcolor{destaque}{\checkmark}] \textbf{General objective} (one sentence)
+\medskip
+\item[\textcolor{destaque}{\checkmark}] \textbf{Specific objectives} (three to five)
+\medskip
+\item[\textcolor{destaque}{\checkmark}] \textbf{Contributions and publications}
+\medskip
+\item[\textcolor{destaque}{\checkmark}] \textbf{Organization of the text}
+\end{itemize}
+
+\begin{alertblock}{Test}
+Can you check, at the end, whether each objective was met? If not, rewrite it.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Writing Objectives You Can Prove}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{alertblock}{Hard to prove}
+\begin{itemize}
+\item Study 6G networks.
+\item Understand machine learning.
+\item Improve the system.
+\end{itemize}
+\end{alertblock}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Easy to check}
+\begin{itemize}
+\item Implement method A in simulator B.
+\item Compare A with two baselines in terms of BER.
+\item Measure the running time of A.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\centering
+\textbf{Useful verbs:} implement, compare, measure, model, evaluate, validate.
+\end{frame}
+
+\begin{frame}{Chapter 2: Background and Related Work}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{Background}
+\textbf{Teaches the reader.}\\[3pt]
+Concepts, models and notation used in \alert{your} next chapters.
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Related Work}
+\textbf{Positions your work.}\\[3pt]
+What others did, what is missing and where \alert{you} enter.
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\begin{itemize}
+\item Group papers by \textbf{idea}, not one paragraph per paper.
+\item End with a comparison table. The last row is your work.
+\end{itemize}
+
+\begin{alertblock}{Cut it}
+If Chapters 3 to 5 never use a concept, it does not belong in Chapter 2.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Chapter 3: Proposal and Method}
+\begin{itemize}
+\item \textbf{System model:} assumptions, variables, notation.
+\medskip
+\item \textbf{Proposal:} a block diagram first, then the details.
+\medskip
+\item \textbf{Setup:} tools with versions, parameters, datasets, seeds.
+\medskip
+\item \textbf{Baselines and metrics:} compared with whom, measured how.
+\end{itemize}
+
+\bigskip
+\begin{beamerboxesrounded}[shadow=true]{}
+\centering A paper says \textit{what} you chose. A dissertation also says \alert{why}.
+\end{beamerboxesrounded}
+\end{frame}
+
+\begin{frame}{Chapter 4: Results and Discussion}
+\textbf{For each figure or table, write four moves:}
+
+\medskip
+\begin{enumerate}
+\item \textbf{Point:} what does this figure compare?
+\medskip
+\item \textbf{Read:} what is the main number or trend?
+\medskip
+\item \textbf{Explain:} why does it happen?
+\medskip
+\item \textbf{Connect:} which objective does it answer?
+\end{enumerate}
+
+\bigskip
+\begin{alertblock}{Negative results also count}
+If something did not work, say so and explain what you learned.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Chapter 5: Conclusion}
+\begin{columns}[T]
+\begin{column}{0.31\textwidth}
+\begin{block}{Answer}
+Return to the question. Answer each objective, one by one.
+\end{block}
+\end{column}
+\begin{column}{0.31\textwidth}
+\begin{block}{Limitations}
+Where is the answer valid? Where is it not?
+\end{block}
+\end{column}
+\begin{column}{0.31\textwidth}
+\begin{block}{Future Work}
+What would you do with six more months?
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\begin{alertblock}{Mirror test}
+Read only Chapters 1 and 5. Do they tell the same story?
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Activity: Your Dissertation on One Page}
+\small
+\textbf{My question:} \rule{8.6cm}{0.4pt}
+
+\bigskip
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|p{3cm}|p{2.2cm}|p{2.6cm}|p{2cm}|}
+\hline
+\textbf{Specific objective} & \textbf{Method} & \textbf{Evidence} (figure or table) & \textbf{Status}\\
+\hline
+1. & & & \\ \hline
+2. & & & \\ \hline
+3. & & & \\ \hline
+\end{tabular}
+
+\bigskip
+\begin{beamerboxesrounded}[shadow=true]{}
+\centering 10 minutes alone, 5 minutes with a partner. \alert{Empty cells are your to-do list.}
+\end{beamerboxesrounded}
+\end{frame}
+
+\section{From Papers to Dissertation}
+
+\begin{frame}{Do Not Staple Your Papers Together}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{alertblock}{Stapled}
+\begin{itemize}
+\item Three introductions
+\item The same background, repeated
+\item Different symbols for the same variable
+\item No common conclusion
+\end{itemize}
+\end{alertblock}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Integrated}
+\begin{itemize}
+\item One question for all papers
+\item One background chapter
+\item One notation, one acronym list
+\item A bridge between chapters
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\centering
+Add back what the page limit removed: derivations, extra scenarios, decisions.
+\end{frame}
+
+\begin{frame}{Reusing Your Own IEEE Paper}
+\textbf{IEEE lets authors reuse their article in a thesis or dissertation without a permission request, under conditions [1]:}
+
+\medskip
+\begin{itemize}
+\item \textbf{Cite} the original article and add the \textcopyright{} 20XX IEEE notice.
+\item \textbf{Figures and tables:} the notice goes with each one.
+\item \textbf{Online version:} use the \alert{accepted} version, not the published PDF.
+\item \textbf{Large portions of text:} if you are not the senior author, ask for that author's approval.
+\end{itemize}
+
+\medskip
+\begin{alertblock}{Be open about it}
+Say in the introduction which chapters come from which papers, and what your own part was.
+\end{alertblock}
+\end{frame}
+
+\section{Writing It Without Panic}
+
+\begin{frame}[fragile]{One File per Chapter}
+\begin{codigo}
+% Dissertacao_Tese.tex (main file of the Inatel template)
+\includeonly{Capitulos/Cap3} % compile only this chapter
+\begin{document}
+% ... cover, lists, abstract ...
+\include{Capitulos/Cap1}     % Introduction
+\include{Capitulos/Cap2}     % Body: background
+\include{Capitulos/Cap3}     % Body: method, results
+\include{Capitulos/Cap4}     % Conclusion
+% ... references, appendices ...
+\end{document}
+\end{codigo}
+\begin{itemize}
+\item \texttt{\textbackslash includeonly} makes long documents compile faster.
+\item Comment it out to build the full document.
+\item Need one more chapter? Create a file and add one \texttt{\textbackslash include} line.
+\ifx\templatelink\empty\else
+\item See it for real: \href{\templatelink}{\color{destaque}\underline{Inatel's dissertation template}}
+\fi
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The Order You Write Is Not the Order We Read}
+\centering
+\begin{tikzpicture}[et/.style={draw, thick, rounded corners=2pt, fill=structure.fg!10, minimum width=2.75cm, minimum height=1.25cm, align=center, font=\small}, seta/.style={-{Latex[length=2.2mm]}, very thick, destaque}, node distance=0.7cm]
+\node[et] (a) {\textbf{1.} Method};
+\node[et, right=of a] (b) {\textbf{2.} Results};
+\node[et, right=of b] (c) {\textbf{3.} Background};
+\node[et, below=1cm of c] (d) {\textbf{4.} Conclusion};
+\node[et, left=of d] (e) {\textbf{5.} Introduction};
+\node[et, left=of e] (f) {\textbf{6.} Abstract};
+\draw[seta] (a)--(b); \draw[seta] (b)--(c); \draw[seta] (c)--(d); \draw[seta] (d)--(e); \draw[seta] (e)--(f);
+\end{tikzpicture}
+
+\bigskip
+Start with what you already know. Finish with what depends on everything else.
+
+\bigskip
+\begin{beamerboxesrounded}[shadow=true]{}
+\centering Write the question and the objectives \alert{before} step 1.
+\end{beamerboxesrounded}
+\end{frame}
+
+\begin{frame}{Plan Backwards from the Defense}
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}rl@{}}
+\toprule
+\textbf{Weeks to go} & \textbf{What is ready}\\
+\midrule
+16 & Question, objectives and list of figures\\
+14 & Method chapter to supervisor\\
+11 & Results chapter to supervisor\\
+9 & Background and related work\\
+7 & Conclusion, introduction and abstract\\
+6 & Full draft to supervisor\\
+4 & Final text to the committee\\
+2 & Slides ready, first rehearsal\\
+\textbf{0} & \textbf{Defense}\\
+\bottomrule
+\end{tabular}
+
+\medskip
+{\footnotesize An example, not a rule. Check your program's deadlines first and adjust.}
+\end{frame}
+
+\begin{frame}{Working with Your Supervisor}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{Send}
+\begin{itemize}
+\item One chapter at a time
+\item A clear question: \textit{``Is Section 3.2 convincing?''}
+\item A date you need it by
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{After the feedback}
+\begin{itemize}
+\item Mark what you changed
+\item Say what you did not change, and why
+\item Write down each decision
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\begin{alertblock}{Do not wait for perfect}
+An ugly draft can be corrected. An empty page cannot.
+\end{alertblock}
+\end{frame}
+
+\section{The Defense}
+
+\begin{frame}{What the Committee Wants to Know}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\begin{block}{Is it yours?}
+Can you explain every choice, equation and figure?
+\end{block}
+\begin{block}{Is it solid?}
+Is the comparison fair? Can it be reproduced?
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{Is it honest?}
+Do you know the limits of your work?
+\end{block}
+\begin{block}{Does it matter?}
+Who can use it, and what comes next?
+\end{block}
+\end{column}
+\end{columns}
+
+\bigskip
+\centering
+You are the person in the room who knows this work best.
+\end{frame}
+
+\begin{frame}{Questions to Rehearse}
+\begin{enumerate}
+\item What is your contribution, in one sentence?
+\medskip
+\item Why this method and not another one?
+\medskip
+\item Why these baselines, this dataset, these parameters?
+\medskip
+\item What happens if this assumption is false?
+\medskip
+\item What would you do differently today?
+\end{enumerate}
+
+\bigskip
+\begin{alertblock}{If you do not know}
+\textit{``I did not test that. I would expect\ldots{} because\ldots{} and I could verify it by\ldots''}
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Before You Submit}
+\begin{itemize}
+\item[\textcolor{destaque}{\checkmark}] Every objective has an answer in the conclusion.
+\medskip
+\item[\textcolor{destaque}{\checkmark}] Every figure and table is mentioned in the text.
+\medskip
+\item[\textcolor{destaque}{\checkmark}] One symbol means one thing.
+\medskip
+\item[\textcolor{destaque}{\checkmark}] No ``\textbf{??}'' and no ``\textbf{[?]}'' in the PDF.
+\medskip
+\item[\textcolor{destaque}{\checkmark}] Reused papers are cited, with the right notice.
+\medskip
+\item[\textcolor{destaque}{\checkmark}] Template and deadlines confirmed with the program office.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Your Next Step}
+\vfill
+\begin{center}
+{\Large\bfseries\color{structure.fg} One question. One page. This week.}
+
+\vspace{0.8cm}
+Send your one-page map to your supervisor.
+
+\vspace{1.1cm}
+{\Large Questions?}
+
+\bigskip
+\texttt{bianca.s@inatel.br}
+\end{center}
+\vfill
+\end{frame}
+
+\begin{frame}{References}
+\footnotesize
+[1] IEEE Author Center. Avoid infringement upon IEEE copyright: Can I reuse my published article in my thesis?\\
+\url{https://journals.ieeeauthorcenter.ieee.org/choose-a-publishing-agreement/avoid-infringement-upon-ieee-copyright/}
+\end{frame}
