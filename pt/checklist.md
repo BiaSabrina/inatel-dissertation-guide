@@ -10,6 +10,7 @@
 - [ ] Outro aluno conseguiria repetir o método
 - [ ] As limitações estão escritas
 - [ ] O resumo inclui o principal número
+- [ ] Há um Resumo em português e um Abstract em inglês, os dois com palavras-chave
 
 **Figuras, tabelas e notação**
 
@@ -33,5 +34,5 @@
 
 **Programa**
 
-- [ ] Modelo, idioma e prazos confirmados com a secretaria
+- [ ] Modelo, idioma, estilo de citação e prazos confirmados com a secretaria
 - [ ] O orientador aprovou esta versão

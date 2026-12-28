@@ -10,6 +10,7 @@
 - [ ] Another student could repeat the method
 - [ ] The limitations are written
 - [ ] The abstract includes the main number
+- [ ] There is a Resumo in Portuguese and an Abstract in English, both with keywords
 
 **Figures, tables and notation**
 
@@ -33,5 +34,5 @@
 
 **Program**
 
-- [ ] Template, language and deadlines confirmed with the program office
+- [ ] Template, language, citation style and deadlines confirmed with the program office
 - [ ] Supervisor approved this version

@@ -104,4 +104,4 @@ Não apresente resultados novos aqui.
 
 Escreva por último, em cinco passos: contexto, lacuna ou objetivo, método, resultados e conclusão. Conte o final e inclua o seu principal **número**.
 
-Se você escrever em inglês, pergunte à secretaria se também precisa de um Resumo em português. O template já inclui um.
+As diretrizes do Inatel pedem um Resumo em português e um *Abstract* em inglês, cada um com palavras-chave. Escreva o Resumo em um único parágrafo, sem fórmulas nem abreviaturas.

@@ -17,6 +17,14 @@
 | 6 | [Schedule and defense](en/06-schedule-and-defense.md) | [Cronograma e defesa](pt/06-cronograma-e-defesa.md) |
 | Print / Imprimir | [One-page map](en/one-page-map.md) · [Checklist](en/checklist.md) | [Mapa de uma página](pt/mapa-de-uma-pagina.md) · [Checklist](pt/checklist.md) |
 
+## Download the template / Baixe o template
+
+**[⬇ Inatel-Dissertation-Template.zip](template/Inatel-Dissertation-Template.zip?raw=true)**
+
+**EN** Upload it to Overleaf (*New Project → Upload Project*) and start writing. [Instructions](en/03-template.md)
+
+**PT** Envie ao Overleaf (*Novo projeto → Carregar projeto*) e comece a escrever. O template está em inglês. [Instruções](pt/03-template.md)
+
 ## Class material / Material da aula
 
 - [`slides/`](slides): slides of the class *Writing Your Dissertation* (PDF and LaTeX source) / slides da aula, em inglês (PDF e código LaTeX)

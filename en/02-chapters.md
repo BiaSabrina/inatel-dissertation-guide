@@ -104,4 +104,4 @@ Do not add new results here.
 
 Write it last, in five steps: context, gap or objective, method, results, conclusion. Tell the ending and include your main **number**.
 
-If you write in English, ask the program office whether you also need a *Resumo* in Portuguese. The template includes one.
+The Inatel guidelines ask for both a *Resumo* in Portuguese and an *Abstract* in English, each with keywords. Write the Resumo in one paragraph, without formulas or abbreviations.
