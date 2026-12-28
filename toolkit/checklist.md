@@ -36,3 +36,9 @@
 
 - [ ] Template, language, citation style and deadlines confirmed with the program office
 - [ ] Supervisor approved this version
+- [ ] Credits, English exam and publications completed
+- [ ] Doctorate: qualification exam passed
+- [ ] Declaration of absence of plagiarism signed
+- [ ] Electronic file deposited before requesting the defense
+
+The requirements are in the [Inatel regulation](https://inatel.br/mestrado-doutorado/documents/2027/regulamento-mestrado-doutorado-julho-2026.pdf) (in Portuguese). See a [summary](../guide/06-schedule-and-defense.md#61-know-your-path).

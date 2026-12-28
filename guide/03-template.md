@@ -167,7 +167,7 @@ The folder `Diretrizes` has the guidelines of the master's program (2010, in Por
 | Dedication | Optional |
 | Conclusion | Must correspond to the objectives |
 | Annexes and appendices | Annexes use letters (A, B). Appendices use numbers (1 or I) |
-| Copies for the committee | Four |
+| Copies for the committee | Four. The 2026 regulation asks for an electronic file |
 
 **Ask about these three points,** because the template does not follow the document:
 

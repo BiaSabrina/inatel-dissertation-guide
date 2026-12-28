@@ -30,7 +30,8 @@ A dissertation is one question, fully explored. Every chapter hangs on the same 
 | have results, but no text | [Write the chapters](guide/02-chapters.md) |
 | already have a paper | [Reuse your papers](guide/05-reusing-papers.md) |
 | are fighting with LaTeX | [When something goes wrong](guide/03-template.md#39-when-something-goes-wrong) |
-| have a defense date | [Schedule and defense](guide/06-schedule-and-defense.md) |
+| are preparing the doctoral qualification | [The qualification exam](guide/06-schedule-and-defense.md#62-the-qualification-exam-doctorate) |
+| have a defense date | [Plan backwards](guide/06-schedule-and-defense.md#63-plan-backwards-from-the-defense) |
 | have only 15 minutes | [One-page map](toolkit/one-page-map.md) |
 
 ## Do not start with the introduction

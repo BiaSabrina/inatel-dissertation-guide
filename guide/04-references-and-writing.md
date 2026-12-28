@@ -25,7 +25,7 @@
 - **Scope:** is your topic there? A famous journal outside your topic is the wrong journal.
 - **Impact factor:** measures citations. It does not prove that the review is rigorous.
 - **SJR and quartile (SCImago):** always ask "Q1 in which category?"
-- **Qualis (Brazil):** for the 2025–2028 cycle, CAPES changed the focus from the journal to the article. Check the current documents of your area and talk to your supervisor. [Read more (Pesquisa FAPESP, in Portuguese)](https://revistapesquisa.fapesp.br/qualis-periodicos-sera-substituido-por-classificacao-com-foco-nos-artigos/)
+- **Qualis (Brazil):** for the 2025–2028 cycle, CAPES changed the focus from the journal to the article. The Inatel regulation of July 2026 still uses Qualis for the publications required before the defense, so ask the program office how your article will be counted. [Read more (Pesquisa FAPESP, in Portuguese)](https://revistapesquisa.fapesp.br/qualis-periodicos-sera-substituido-por-classificacao-com-foco-nos-artigos/)
 
 ## 4.3 Write clearly
 
