@@ -6,7 +6,8 @@
   <a href="template/Inatel-Dissertation-Template.zip?raw=true"><b>Download the template</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="guide/README.md"><b>Read the guide</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="toolkit/worked-example.md"><b>See an example</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="slides/Writing-Your-Dissertation.pdf"><b>Slides</b></a>
+  <a href="slides/Writing-Your-Dissertation.pdf"><b>Slides</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://inatel.br/mestrado-doutorado/"><b>Inatel program page</b></a>
 </p>
 
 A dissertation is one question, fully explored. Every chapter hangs on the same thread, and **the last chapter answers the first one**. This guide helps you find that thread and hold on to it until the defense.
@@ -50,6 +51,17 @@ Start with what you already know. Finish with what depends on everything else. [
 
 [Download the `.zip`](template/Inatel-Dissertation-Template.zip?raw=true) and upload it to Overleaf as it is. The [instructions](guide/03-template.md) cover the cover page, new chapters, acronyms, references and the most common errors.
 
+## Official Inatel pages
+
+| Page | What you find |
+|---|---|
+| **[Master's and doctorate at Inatel](https://inatel.br/mestrado-doutorado/)** | Admission, documents, calendars and news of the program |
+| [Regulation, July 2026](https://inatel.br/mestrado-doutorado/documents/2027/regulamento-mestrado-doutorado-julho-2026.pdf) | Credits, qualification, committee, defense and deadlines |
+| [Dissertation guidelines](https://inatel.br/mestrado-doutorado/documents/diretrizes-e-modelo-para-dissertacao-de-mestrado-stricto-sensu.pdf) | Structure and format of the text |
+| [Academic calendar, 2027](https://inatel.br/mestrado-doutorado/documents/2027/calendario-mestrado-doutorado-2027.pdf) | Dates of the year |
+
+These pages are in Portuguese.
+
 ## What is in this repository
 
 | Folder | What you find |
@@ -60,7 +72,7 @@ Start with what you already know. Finish with what depends on everything else. [
 | [`slides`](slides/README.md) | The class *Writing Your Dissertation* |
 
 > [!IMPORTANT]
-> This guide does not replace the official rules. Confirm the template, the language, the deadlines and the defense rules with the program office.
+> This guide does not replace the official rules. Confirm the template, the language, the deadlines and the defense rules on the [program page](https://inatel.br/mestrado-doutorado/) or with the program office.
 
 ---
 
