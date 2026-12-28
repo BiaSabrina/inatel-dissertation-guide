@@ -65,3 +65,7 @@ Start with what you already know. Finish with what depends on everything else. [
 ---
 
 <sub>Guide and class by <b>Bianca Sabrina de Cássia da Silva</b> (bianca.s@inatel.br). Original LaTeX template by <b>Lucas dos Santos Costa</b>, Inatel.</sub>
+
+<p align="center">
+  <a href="https://www.inatel.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"><img src="assets/light/footer.svg" alt="Instituto Nacional de Telecomunicações – Inatel. Av. João de Camargo, 510, Santa Rita do Sapucaí, CEP 37540-000, MG, Brasil. www.inatel.br" width="100%"></picture></a>
+</p>
