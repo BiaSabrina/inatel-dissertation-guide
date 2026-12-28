@@ -1,29 +1,29 @@
-# Dissertation guide
+# The guide
 
 <sub>[Home](../README.md) / Guide</sub>
 
-If you remember only one idea, remember this one:
+Each step has one page. Follow them in order the first time, and come back to any page when you need it.
 
-> **Problem → Gap → Question → Objectives → Method → Results → Answer**
->
-> The last chapter answers the question of the first one.
+<p align="center">
+  <a href="01-plan.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/card-1.svg"><img src="../assets/light/card-1.svg" alt="1. Plan: a question you can say in one sentence" width="49%"></picture></a>
+  <a href="02-chapters.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/card-2.svg"><img src="../assets/light/card-2.svg" alt="2. Write the chapters: evidence for every objective" width="49%"></picture></a>
+  <a href="03-template.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/card-3.svg"><img src="../assets/light/card-3.svg" alt="3. Use the template: a PDF with your name on the cover" width="49%"></picture></a>
+  <a href="04-references-and-writing.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/card-4.svg"><img src="../assets/light/card-4.svg" alt="4. References and writing: text that is easy to follow and to check" width="49%"></picture></a>
+  <a href="05-reusing-papers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/card-5.svg"><img src="../assets/light/card-5.svg" alt="5. Reuse your papers: one story, not three stapled PDFs" width="49%"></picture></a>
+  <a href="06-schedule-and-defense.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/card-6.svg"><img src="../assets/light/card-6.svg" alt="6. Schedule and defense: a plan, and answers you have rehearsed" width="49%"></picture></a>
+</p>
 
-## Your path
+## Keep these beside you
 
-| Step | What you do | You are done when |
-|---|---|---|
-| 1 | [Plan](01-plan.md) | You can say your question in one sentence |
-| 2 | [Write the chapters](02-chapters.md) | Every objective has evidence |
-| 3 | [Use the template](03-template.md) | The PDF compiles with your data on the cover |
-| 4 | [References and good writing](04-references-and-writing.md) | Every claim has a source or a result |
-| 5 | [Reuse your papers correctly](05-reusing-papers.md) | Every reused part is cited |
-| 6 | [Schedule and defense](06-schedule-and-defense.md) | You rehearsed aloud |
-
-**Short on time?** Fill in the [one-page map](one-page-map.md) today. It takes about 15 minutes and shows what is missing.
+- **[One-page map](../toolkit/one-page-map.md)**, to fill in before you write
+- **[Worked example](../toolkit/worked-example.md)**, to see how the pieces fit together
+- **[Checklist](../toolkit/checklist.md)**, to use before you submit
 
 ## Dissertation or thesis?
 
-In Brazil, *dissertação* is the master's work and *tese* is the doctoral work. In the United States, the names are usually the other way around: *master's thesis* and *doctoral dissertation*. When you write to someone abroad, say "master's" or "doctoral" to avoid confusion.
+| | In Brazil | In the United States, usually | What it shows |
+|---|---|---|---|
+| **Master's** | *Dissertação* | Master's thesis | Command of the topic and the method, with a clear contribution |
+| **Doctorate** | *Tese* | Doctoral dissertation | An original contribution to the field |
 
-- **Master's:** shows that you command the topic and the method. The contribution can be modest, but it must be clear.
-- **Doctorate:** shows an original contribution to the field.
+When you write to someone abroad, say "master's" or "doctoral" to avoid confusion.

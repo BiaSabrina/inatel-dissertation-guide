@@ -2,6 +2,12 @@
 
 <sub>[Home](../README.md) / [Guide](README.md) / Step 2 of 6</sub>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/step-2.svg"><img src="../assets/light/step-2.svg" alt="Step 2 of 6" width="100%"></picture>
+</p>
+
+**Give each chapter one job, and connect them all.**
+
 ## The map
 
 | Chapter | It answers |
@@ -17,7 +23,7 @@ This is a common structure in engineering, not a rule. You can have two method c
 ## The order you write is not the order we read
 
 <p align="center">
-  <img src="../assets/writing-order.svg" alt="Write in this order: method, results, background, conclusion, introduction, abstract" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/writing-order.svg"><img src="../assets/light/writing-order.svg" alt="Write in this order: method, results, background, conclusion, introduction, abstract" width="100%"></picture>
 </p>
 
 Start with what you already know. Finish with what depends on everything else. Write the question and the objectives before all of this.
@@ -80,7 +86,7 @@ A paper says *what* you chose. A dissertation also says **why**. For example: "W
 For **each** figure or table, write four moves:
 
 <p align="center">
-  <img src="../assets/four-moves.svg" alt="Four moves for each figure: point, read, explain, connect" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/four-moves.svg"><img src="../assets/light/four-moves.svg" alt="Four moves for each figure: point, read, explain, connect" width="100%"></picture>
 </p>
 
 1. **Point:** what does this figure compare?
@@ -93,6 +99,8 @@ For **each** figure or table, write four moves:
 - Use neutral words: *showed, reached, indicated*. The number does not need "incredible".
 - If you are not sure about the cause, say so: "One possible reason is ..."
 - Negative results count. If something did not work, explain what you learned.
+
+See the four moves in a [worked example](../toolkit/worked-example.md#4-one-figure-four-moves).
 
 **Good figures:** readable axes with units, a caption that explains the figure, and nothing that can be removed.
 
@@ -111,6 +119,12 @@ Do not add new results here.
 Write it last, in five steps: context, gap or objective, method, results, conclusion. Tell the ending and include your main **number**.
 
 The Inatel guidelines ask for both a *Resumo* in Portuguese and an *Abstract* in English, each with keywords. Write the Resumo in one paragraph, without formulas or abbreviations.
+
+## You are done when
+
+- [ ] Every chapter answers its own question
+- [ ] Every figure has its four moves
+- [ ] Chapters 1 and 5 tell the same story
 
 ---
 

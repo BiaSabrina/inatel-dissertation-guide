@@ -1,6 +1,6 @@
 # My dissertation on one page
 
-<sub>[Home](../README.md) / [Guide](README.md)</sub>
+<sub>[Home](../README.md) / [Toolkit](README.md) / One-page map</sub>
 
 **Problem:**
 

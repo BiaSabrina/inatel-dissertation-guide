@@ -2,10 +2,16 @@
 
 <sub>[Home](../README.md) / [Guide](README.md) / Step 6 of 6</sub>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/step-6.svg"><img src="../assets/light/step-6.svg" alt="Step 6 of 6" width="100%"></picture>
+</p>
+
+**Finish on time, and arrive prepared.**
+
 ## 6.1 Plan backwards from the defense
 
 <p align="center">
-  <img src="../assets/timeline.svg" alt="Example schedule, from sixteen weeks before the defense to the defense" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/timeline.svg"><img src="../assets/light/timeline.svg" alt="Example schedule, from sixteen weeks before the defense to the defense" width="100%"></picture>
 </p>
 
 | Weeks to go | What is ready |
@@ -77,6 +83,12 @@ Listen to the whole question, take a breath and write it down if you need to.
 - Ask for the deadline and the steps of the final version.
 - Add the library card and, if required, the signed approval page.
 
+## You are done when
+
+- [ ] The official deadlines are in your schedule
+- [ ] You answered the five questions aloud
+- [ ] You know what you will say when you do not know
+
 ---
 
-[← Reuse your papers](05-reusing-papers.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Checklist →](checklist.md)
+[← Reuse your papers](05-reusing-papers.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Checklist →](../toolkit/checklist.md)

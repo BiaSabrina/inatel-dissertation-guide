@@ -1,6 +1,6 @@
 # Checklist before you submit
 
-<sub>[Home](../README.md) / [Guide](README.md)</sub>
+<sub>[Home](../README.md) / [Toolkit](README.md) / Checklist</sub>
 
 **Content**
 

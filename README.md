@@ -1,55 +1,66 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="How to write a dissertation: problem, gap, question, objectives, method, results, answer" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" alt="How to write a dissertation: problem, gap, question, objectives, method, results, answer" width="100%"></picture>
 </p>
 
 <p align="center">
-  <a href="template/Inatel-Dissertation-Template.zip?raw=true"><b>Download the template</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="guide/README.md"><b>Read the guide</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="slides/Writing-Your-Dissertation.pdf"><b>See the slides</b></a>
+  <a href="template/Inatel-Dissertation-Template.zip?raw=true"><b>Download the template</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="guide/README.md"><b>Read the guide</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="toolkit/worked-example.md"><b>See an example</b></a> &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="slides/Writing-Your-Dissertation.pdf"><b>Slides</b></a>
 </p>
 
-<br>
+A dissertation is one question, fully explored. Every chapter hangs on the same thread, and **the last chapter answers the first one**. This guide helps you find that thread and hold on to it until the defense.
 
-A dissertation is one question, fully explored. Everything in it hangs on the same thread, and **the last chapter answers the first one**.
+## Follow the six steps
 
-> [!TIP]
-> **Only have 15 minutes?** Fill in the [one-page map](guide/one-page-map.md). The empty cells are your to-do list.
+<p align="center">
+  <a href="guide/01-plan.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-1.svg"><img src="assets/light/card-1.svg" alt="1. Plan: a question you can say in one sentence" width="49%"></picture></a>
+  <a href="guide/02-chapters.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-2.svg"><img src="assets/light/card-2.svg" alt="2. Write the chapters: evidence for every objective" width="49%"></picture></a>
+  <a href="guide/03-template.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-3.svg"><img src="assets/light/card-3.svg" alt="3. Use the template: a PDF with your name on the cover" width="49%"></picture></a>
+  <a href="guide/04-references-and-writing.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-4.svg"><img src="assets/light/card-4.svg" alt="4. References and writing: text that is easy to follow and to check" width="49%"></picture></a>
+  <a href="guide/05-reusing-papers.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-5.svg"><img src="assets/light/card-5.svg" alt="5. Reuse your papers: one story, not three stapled PDFs" width="49%"></picture></a>
+  <a href="guide/06-schedule-and-defense.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-6.svg"><img src="assets/light/card-6.svg" alt="6. Schedule and defense: a plan, and answers you have rehearsed" width="49%"></picture></a>
+</p>
 
-## The guide
+## Start where you are
 
-| | Step | You leave with |
-|:-:|---|---|
-| **1** | [Plan](guide/01-plan.md) | A question you can say in one sentence |
-| **2** | [Write the chapters](guide/02-chapters.md) | Evidence for every objective |
-| **3** | [Use the LaTeX template](guide/03-template.md) | A PDF with your name on the cover |
-| **4** | [References and good writing](guide/04-references-and-writing.md) | Text that is easy to follow and to check |
-| **5** | [Reuse your papers](guide/05-reusing-papers.md) | One story, not three stapled PDFs |
-| **6** | [Schedule and defense](guide/06-schedule-and-defense.md) | A plan, and answers you have rehearsed |
-
-Before you submit, go through the [checklist](guide/checklist.md).
+| If you... | Go to |
+|---|---|
+| have a topic, but no question | [Plan](guide/01-plan.md) |
+| have results, but no text | [Write the chapters](guide/02-chapters.md) |
+| already have a paper | [Reuse your papers](guide/05-reusing-papers.md) |
+| are fighting with LaTeX | [When something goes wrong](guide/03-template.md#39-when-something-goes-wrong) |
+| have a defense date | [Schedule and defense](guide/06-schedule-and-defense.md) |
+| have only 15 minutes | [One-page map](toolkit/one-page-map.md) |
 
 ## Do not start with the introduction
 
 <p align="center">
-  <img src="assets/writing-order.svg" alt="Write in this order: method, results, background, conclusion, introduction, abstract" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/writing-order.svg"><img src="assets/light/writing-order.svg" alt="Write in this order: method, results, background, conclusion, introduction, abstract" width="100%"></picture>
 </p>
 
 Start with what you already know. Finish with what depends on everything else. [See what goes in each chapter](guide/02-chapters.md).
 
-## The template
+## Start from the template
 
 <p align="center">
-  <img src="assets/template-steps.svg" alt="Download the zip, upload it to Overleaf, edit your data, recompile and write" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/template-steps.svg"><img src="assets/light/template-steps.svg" alt="Download the zip, upload it to Overleaf, edit your data, recompile and start writing" width="100%"></picture>
 </p>
 
-[Download the `.zip`](template/Inatel-Dissertation-Template.zip?raw=true), upload it to Overleaf and start writing. The [instructions](guide/03-template.md) cover the cover page, new chapters, acronyms, references and the most common errors.
+[Download the `.zip`](template/Inatel-Dissertation-Template.zip?raw=true) and upload it to Overleaf as it is. The [instructions](guide/03-template.md) cover the cover page, new chapters, acronyms, references and the most common errors.
+
+## What is in this repository
+
+| Folder | What you find |
+|---|---|
+| [`guide`](guide/README.md) | The six steps, one page each |
+| [`toolkit`](toolkit/README.md) | A map to fill in, a complete example and a final checklist |
+| [`template`](template) | The LaTeX template, ready for Overleaf |
+| [`slides`](slides/README.md) | The class *Writing Your Dissertation* |
 
 > [!IMPORTANT]
 > This guide does not replace the official rules. Confirm the template, the language, the deadlines and the defense rules with the program office.
 
-## Credits
+---
 
-Guide and class by **Bianca Sabrina de Cássia da Silva** (bianca.s@inatel.br).
-Original LaTeX template by **Lucas dos Santos Costa**, Inatel.
+<sub>Guide and class by <b>Bianca Sabrina de Cássia da Silva</b> (bianca.s@inatel.br). Original LaTeX template by <b>Lucas dos Santos Costa</b>, Inatel.</sub>

@@ -2,6 +2,12 @@
 
 <sub>[Home](../README.md) / [Guide](README.md) / Step 3 of 6</sub>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/step-3.svg"><img src="../assets/light/step-3.svg" alt="Step 3 of 6" width="100%"></picture>
+</p>
+
+**Go from a `.zip` file to a PDF with your name on it.**
+
 **[⬇ Download the template (.zip)](../template/Inatel-Dissertation-Template.zip?raw=true)**
 
 According to its original notes, using the template is optional. You are responsible for checking that your text follows the program's guidelines, which are in the folder `Diretrizes`. The English cover and approval page are a translation, not an official version, so confirm that they are accepted.
@@ -9,7 +15,7 @@ According to its original notes, using the template is optional. You are respons
 ## 3.1 First steps
 
 <p align="center">
-  <img src="../assets/template-steps.svg" alt="Download the zip, upload it to Overleaf, edit your data, recompile and write" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/template-steps.svg"><img src="../assets/light/template-steps.svg" alt="Download the zip, upload it to Overleaf, edit your data, recompile and start writing" width="100%"></picture>
 </p>
 
 1. Download the `.zip`. Do not unzip it.
@@ -168,6 +174,12 @@ The folder `Diretrizes` has the guidelines of the master's program (2010, in Por
 - **Citations:** the guidelines recommend author and year, in alphabetical order. The template uses numbers, in the IEEE style.
 - **Program:** the guidelines say to use Microsoft Word. The template uses LaTeX.
 - **Language:** the guidelines do not say whether the whole text can be in English.
+
+## You are done when
+
+- [ ] The PDF compiles without errors
+- [ ] Your data is on the cover and on the title page
+- [ ] No example text is left
 
 ---
 

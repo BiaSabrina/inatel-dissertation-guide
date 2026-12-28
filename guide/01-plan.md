@@ -2,6 +2,12 @@
 
 <sub>[Home](../README.md) / [Guide](README.md) / Step 1 of 6</sub>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/step-1.svg"><img src="../assets/light/step-1.svg" alt="Step 1 of 6" width="100%"></picture>
+</p>
+
+**Turn a topic into a question you can answer.**
+
 Do not start with the title or the introduction. Start with the question.
 
 ## 1.1 From problem to question
@@ -36,10 +42,12 @@ Write down what you will **not** do. For example: "This work considers only a si
 
 ## 1.4 The one-page map
 
-Fill in the [one-page map](one-page-map.md). For each objective, write the method and the figure or table that will prove it. **Empty cells are your to-do list.**
+Fill in the [one-page map](../toolkit/one-page-map.md). For each objective, write the method and the figure or table that will prove it. **Empty cells are your to-do list.**
 
 > [!TIP]
 > Send this page to your supervisor before you write the first chapter. Changing a page is easy. Changing a chapter is not.
+
+See a [complete example](../toolkit/worked-example.md), from the topic to the abstract.
 
 ## Common mistakes
 
@@ -47,6 +55,12 @@ Fill in the [one-page map](one-page-map.md). For each objective, write the metho
 - A question that needs five years to answer
 - Objectives with "study" or "understand"
 - An objective without any figure, table or proof
+
+## You are done when
+
+- [ ] You can say your question in one sentence
+- [ ] Every objective has a method and a figure or table
+- [ ] Your supervisor has seen the one-page map
 
 ---
 

@@ -2,6 +2,12 @@
 
 <sub>[Home](../README.md) / [Guide](README.md) / Step 5 of 6</sub>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/step-5.svg"><img src="../assets/light/step-5.svg" alt="Step 5 of 6" width="100%"></picture>
+</p>
+
+**Turn separate papers into one story.**
+
 If you already have a paper, you have already started your dissertation. But do not staple your papers together.
 
 | Stapled | Integrated |
@@ -33,6 +39,12 @@ Other publishers have other rules. Check each one.
 ## Be open about it
 
 Write in the introduction which chapters come from which papers, and what your own part was. For example: "Chapter 4 is based on [7]. The author implemented the method and ran the simulations."
+
+## You are done when
+
+- [ ] There is one background chapter and one notation
+- [ ] Every reused part is cited, with the right notice
+- [ ] The introduction says what your own part was
 
 ---
 

@@ -2,6 +2,12 @@
 
 <sub>[Home](../README.md) / [Guide](README.md) / Step 4 of 6</sub>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/dark/step-4.svg"><img src="../assets/light/step-4.svg" alt="Step 4 of 6" width="100%"></picture>
+</p>
+
+**Support what you say, and say it clearly.**
+
 ## 4.1 Find references
 
 | Source | Use it for |
@@ -44,6 +50,12 @@ The numbers in these examples are invented.
 - Copied text needs quotation marks and a citation.
 - For a figure from another work, check the permission rules of the publisher.
 - If you use AI tools, ask your supervisor and the program what is allowed and how to declare it. Check every reference, because these tools can invent them. You are responsible for the text.
+
+## You are done when
+
+- [ ] Every claim has a source or a result
+- [ ] You read every work you cite
+- [ ] You read the text aloud once
 
 ---
 
