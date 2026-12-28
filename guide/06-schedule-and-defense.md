@@ -1,8 +1,12 @@
 # 6. Schedule and defense
 
-[Reuse your papers](05-reusing-papers.md) · [Guide](README.md) · [Checklist](checklist.md)
+<sub>[Home](../README.md) / [Guide](README.md) / Step 6 of 6</sub>
 
 ## 6.1 Plan backwards from the defense
+
+<p align="center">
+  <img src="../assets/timeline.svg" alt="Example schedule, from sixteen weeks before the defense to the defense" width="100%">
+</p>
 
 | Weeks to go | What is ready |
 |---|---|
@@ -16,7 +20,10 @@
 | 2 | Slides ready, first rehearsal |
 | **0** | **Defense** |
 
-This is an example, not a rule. **Check the official deadlines first** and adjust. Your supervisor and the committee need time to read, and you need time to fix things.
+> [!IMPORTANT]
+> This is an example, not a rule. **Check the official deadlines first.**
+
+ Your supervisor and the committee need time to read, and you need time to fix things.
 
 ## 6.2 Work with your supervisor
 
@@ -69,3 +76,7 @@ Listen to the whole question, take a breath and write it down if you need to.
 - Write down all the corrections the same day.
 - Ask for the deadline and the steps of the final version.
 - Add the library card and, if required, the signed approval page.
+
+---
+
+[← Reuse your papers](05-reusing-papers.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Checklist →](checklist.md)

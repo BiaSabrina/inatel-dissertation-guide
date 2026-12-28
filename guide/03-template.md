@@ -1,12 +1,16 @@
 # 3. Use the LaTeX template
 
-[Chapters](02-chapters.md) · [Guide](README.md) · Next: [References and good writing](04-references-and-writing.md)
+<sub>[Home](../README.md) / [Guide](README.md) / Step 3 of 6</sub>
 
 **[⬇ Download the template (.zip)](../template/Inatel-Dissertation-Template.zip?raw=true)**
 
 According to its original notes, using the template is optional. You are responsible for checking that your text follows the program's guidelines, which are in the folder `Diretrizes`. The English cover and approval page are a translation, not an official version, so confirm that they are accepted.
 
 ## 3.1 First steps
+
+<p align="center">
+  <img src="../assets/template-steps.svg" alt="Download the zip, upload it to Overleaf, edit your data, recompile and write" width="100%">
+</p>
 
 1. Download the `.zip`. Do not unzip it.
 2. In [Overleaf](https://www.overleaf.com), click **New Project → Upload Project** and choose the `.zip`. The project is yours, and nobody else can see it until you share it.
@@ -41,6 +45,7 @@ In the template, `Cap1` is the introduction, `Cap2` and `Cap3` are the body, and
 
 **Title page:** fill in the block **YOUR DATA** in `Dissertacao_Tese.tex`.
 
+> [!WARNING]
 > The title, name and year are in **both** places. If you change one, change the other.
 
 For a doctorate, change *Dissertation* to *Thesis* in both places, and change the degree and the program in **YOUR DATA**.
@@ -139,7 +144,10 @@ If you break something, open **History** in Overleaf and go back.
 
 ## 3.11 What the Inatel guidelines say
 
-The folder `Diretrizes` has the guidelines of the master's program (2010, in Portuguese). These are the main points. **The document is from 2010, so ask the program office which rules are still valid.**
+The folder `Diretrizes` has the guidelines of the master's program (2010, in Portuguese). These are the main points. 
+
+> [!NOTE]
+> The document is from 2010, so ask the program office which rules are still valid.
 
 | Topic | Guideline |
 |---|---|
@@ -160,3 +168,7 @@ The folder `Diretrizes` has the guidelines of the master's program (2010, in Por
 - **Citations:** the guidelines recommend author and year, in alphabetical order. The template uses numbers, in the IEEE style.
 - **Program:** the guidelines say to use Microsoft Word. The template uses LaTeX.
 - **Language:** the guidelines do not say whether the whole text can be in English.
+
+---
+
+[← Write the chapters](02-chapters.md) &nbsp;&nbsp;·&nbsp;&nbsp; [References and good writing →](04-references-and-writing.md)

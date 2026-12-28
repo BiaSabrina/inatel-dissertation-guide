@@ -1,6 +1,6 @@
 # 1. Plan
 
-[Guide](README.md) · Next: [Write the chapters](02-chapters.md)
+<sub>[Home](../README.md) / [Guide](README.md) / Step 1 of 6</sub>
 
 Do not start with the title or the introduction. Start with the question.
 
@@ -38,7 +38,8 @@ Write down what you will **not** do. For example: "This work considers only a si
 
 Fill in the [one-page map](one-page-map.md). For each objective, write the method and the figure or table that will prove it. **Empty cells are your to-do list.**
 
-Send this page to your supervisor before you write the first chapter. Changing a page is easy. Changing a chapter is not.
+> [!TIP]
+> Send this page to your supervisor before you write the first chapter. Changing a page is easy. Changing a chapter is not.
 
 ## Common mistakes
 
@@ -46,3 +47,7 @@ Send this page to your supervisor before you write the first chapter. Changing a
 - A question that needs five years to answer
 - Objectives with "study" or "understand"
 - An objective without any figure, table or proof
+
+---
+
+[← Guide](README.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Write the chapters →](02-chapters.md)

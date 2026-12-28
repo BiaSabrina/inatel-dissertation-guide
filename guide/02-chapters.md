@@ -1,6 +1,6 @@
 # 2. Write the chapters
 
-[Plan](01-plan.md) · [Guide](README.md) · Next: [Use the template](03-template.md)
+<sub>[Home](../README.md) / [Guide](README.md) / Step 2 of 6</sub>
 
 ## The map
 
@@ -16,7 +16,9 @@ This is a common structure in engineering, not a rule. You can have two method c
 
 ## The order you write is not the order we read
 
-**Method → Results → Background → Conclusion → Introduction → Abstract**
+<p align="center">
+  <img src="../assets/writing-order.svg" alt="Write in this order: method, results, background, conclusion, introduction, abstract" width="100%">
+</p>
 
 Start with what you already know. Finish with what depends on everything else. Write the question and the objectives before all of this.
 
@@ -77,6 +79,10 @@ A paper says *what* you chose. A dissertation also says **why**. For example: "W
 
 For **each** figure or table, write four moves:
 
+<p align="center">
+  <img src="../assets/four-moves.svg" alt="Four moves for each figure: point, read, explain, connect" width="100%">
+</p>
+
 1. **Point:** what does this figure compare?
 2. **Read:** what is the main number or trend?
 3. **Explain:** why does it happen?
@@ -105,3 +111,7 @@ Do not add new results here.
 Write it last, in five steps: context, gap or objective, method, results, conclusion. Tell the ending and include your main **number**.
 
 The Inatel guidelines ask for both a *Resumo* in Portuguese and an *Abstract* in English, each with keywords. Write the Resumo in one paragraph, without formulas or abbreviations.
+
+---
+
+[← Plan](01-plan.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Use the LaTeX template →](03-template.md)

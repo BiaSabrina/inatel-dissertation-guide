@@ -1,41 +1,55 @@
-# How to Write a Dissertation at Inatel
+<p align="center">
+  <img src="assets/hero.svg" alt="How to write a dissertation: problem, gap, question, objectives, method, results, answer" width="100%">
+</p>
 
-# Como Escrever uma Dissertação no Inatel
+<p align="center">
+  <a href="template/Inatel-Dissertation-Template.zip?raw=true"><b>Download the template</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="guide/README.md"><b>Read the guide</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="slides/Writing-Your-Dissertation.pdf"><b>See the slides</b></a>
+</p>
 
-**EN** A step-by-step guide for master's and doctoral students, from the research question to the defense.
+<br>
 
-**PT** Um guia passo a passo para alunos de mestrado e doutorado, da pergunta de pesquisa até a defesa.
+A dissertation is one question, fully explored. Everything in it hangs on the same thread, and **the last chapter answers the first one**.
 
-| | English | Português |
-|---|---|---|
-| Start here / Comece aqui | [Guide](en/README.md) | [Guia](pt/README.md) |
-| 1 | [Plan](en/01-plan.md) | [Planejar](pt/01-planejar.md) |
-| 2 | [Write the chapters](en/02-chapters.md) | [Escrever os capítulos](pt/02-capitulos.md) |
-| 3 | [Use the LaTeX template](en/03-template.md) | [Usar o template em LaTeX](pt/03-template.md) |
-| 4 | [References and good writing](en/04-references-and-writing.md) | [Referências e boa escrita](pt/04-referencias-e-escrita.md) |
-| 5 | [Reuse your papers correctly](en/05-reusing-papers.md) | [Reutilizar seus artigos corretamente](pt/05-reutilizar-artigos.md) |
-| 6 | [Schedule and defense](en/06-schedule-and-defense.md) | [Cronograma e defesa](pt/06-cronograma-e-defesa.md) |
-| Print / Imprimir | [One-page map](en/one-page-map.md) · [Checklist](en/checklist.md) | [Mapa de uma página](pt/mapa-de-uma-pagina.md) · [Checklist](pt/checklist.md) |
+> [!TIP]
+> **Only have 15 minutes?** Fill in the [one-page map](guide/one-page-map.md). The empty cells are your to-do list.
 
-## Download the template / Baixe o template
+## The guide
 
-**[⬇ Inatel-Dissertation-Template.zip](template/Inatel-Dissertation-Template.zip?raw=true)**
+| | Step | You leave with |
+|:-:|---|---|
+| **1** | [Plan](guide/01-plan.md) | A question you can say in one sentence |
+| **2** | [Write the chapters](guide/02-chapters.md) | Evidence for every objective |
+| **3** | [Use the LaTeX template](guide/03-template.md) | A PDF with your name on the cover |
+| **4** | [References and good writing](guide/04-references-and-writing.md) | Text that is easy to follow and to check |
+| **5** | [Reuse your papers](guide/05-reusing-papers.md) | One story, not three stapled PDFs |
+| **6** | [Schedule and defense](guide/06-schedule-and-defense.md) | A plan, and answers you have rehearsed |
 
-**EN** Upload it to Overleaf (*New Project → Upload Project*) and start writing. [Instructions](en/03-template.md)
+Before you submit, go through the [checklist](guide/checklist.md).
 
-**PT** Envie ao Overleaf (*Novo projeto → Carregar projeto*) e comece a escrever. O template está em inglês. [Instruções](pt/03-template.md)
+## Do not start with the introduction
 
-## Class material / Material da aula
+<p align="center">
+  <img src="assets/writing-order.svg" alt="Write in this order: method, results, background, conclusion, introduction, abstract" width="100%">
+</p>
 
-- [`slides/`](slides): slides of the class *Writing Your Dissertation* (PDF and LaTeX source) / slides da aula, em inglês (PDF e código LaTeX)
+Start with what you already know. Finish with what depends on everything else. [See what goes in each chapter](guide/02-chapters.md).
 
-## Important / Importante
+## The template
 
-**EN** This guide does not replace the official rules of the program. Always confirm the template, the deadlines and the defense rules with the program office.
+<p align="center">
+  <img src="assets/template-steps.svg" alt="Download the zip, upload it to Overleaf, edit your data, recompile and write" width="100%">
+</p>
 
-**PT** Este guia não substitui as regras oficiais do programa. Confirme sempre o modelo, os prazos e as regras da defesa com a secretaria.
+[Download the `.zip`](template/Inatel-Dissertation-Template.zip?raw=true), upload it to Overleaf and start writing. The [instructions](guide/03-template.md) cover the cover page, new chapters, acronyms, references and the most common errors.
 
-## Credits / Créditos
+> [!IMPORTANT]
+> This guide does not replace the official rules. Confirm the template, the language, the deadlines and the defense rules with the program office.
 
-- Guide and class / Guia e aula: Bianca Sabrina de Cássia da Silva (bianca.s@inatel.br)
-- Original LaTeX template / Template LaTeX original: Lucas dos Santos Costa, Inatel
+## Credits
+
+Guide and class by **Bianca Sabrina de Cássia da Silva** (bianca.s@inatel.br).
+Original LaTeX template by **Lucas dos Santos Costa**, Inatel.

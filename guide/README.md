@@ -1,6 +1,6 @@
 # Dissertation guide
 
-[Português](../pt/README.md) · [Home](../README.md)
+<sub>[Home](../README.md) / Guide</sub>
 
 If you remember only one idea, remember this one:
 

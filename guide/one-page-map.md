@@ -1,6 +1,6 @@
 # My dissertation on one page
 
-[Guide](README.md)
+<sub>[Home](../README.md) / [Guide](README.md)</sub>
 
 **Problem:**
 

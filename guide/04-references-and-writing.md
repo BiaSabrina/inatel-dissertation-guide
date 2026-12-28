@@ -1,6 +1,6 @@
 # 4. References and good writing
 
-[Template](03-template.md) · [Guide](README.md) · Next: [Reuse your papers](05-reusing-papers.md)
+<sub>[Home](../README.md) / [Guide](README.md) / Step 4 of 6</sub>
 
 ## 4.1 Find references
 
@@ -44,3 +44,7 @@ The numbers in these examples are invented.
 - Copied text needs quotation marks and a citation.
 - For a figure from another work, check the permission rules of the publisher.
 - If you use AI tools, ask your supervisor and the program what is allowed and how to declare it. Check every reference, because these tools can invent them. You are responsible for the text.
+
+---
+
+[← Use the LaTeX template](03-template.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Reuse your papers →](05-reusing-papers.md)

@@ -1,6 +1,6 @@
 # 5. Reuse your papers correctly
 
-[References](04-references-and-writing.md) · [Guide](README.md) · Next: [Schedule and defense](06-schedule-and-defense.md)
+<sub>[Home](../README.md) / [Guide](README.md) / Step 5 of 6</sub>
 
 If you already have a paper, you have already started your dissertation. But do not staple your papers together.
 
@@ -33,3 +33,7 @@ Other publishers have other rules. Check each one.
 ## Be open about it
 
 Write in the introduction which chapters come from which papers, and what your own part was. For example: "Chapter 4 is based on [7]. The author implemented the method and ran the simulations."
+
+---
+
+[← References and good writing](04-references-and-writing.md) &nbsp;&nbsp;·&nbsp;&nbsp; [Schedule and defense →](06-schedule-and-defense.md)
