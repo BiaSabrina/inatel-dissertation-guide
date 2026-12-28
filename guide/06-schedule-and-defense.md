@@ -23,7 +23,7 @@
 > [!IMPORTANT]
 > This is an example, not a rule. **Check the official deadlines first.**
 
- Your supervisor and the committee need time to read, and you need time to fix things.
+Your supervisor and the committee need time to read, and you need time to fix things.
 
 ## 6.2 Work with your supervisor
 

@@ -144,7 +144,7 @@ If you break something, open **History** in Overleaf and go back.
 
 ## 3.11 What the Inatel guidelines say
 
-The folder `Diretrizes` has the guidelines of the master's program (2010, in Portuguese). These are the main points. 
+The folder `Diretrizes` has the guidelines of the master's program (2010, in Portuguese). These are the main points.
 
 > [!NOTE]
 > The document is from 2010, so ask the program office which rules are still valid.
