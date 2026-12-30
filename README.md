@@ -12,6 +12,14 @@
 
 A dissertation is one question, fully explored. Every chapter hangs on the same thread, and **the last chapter answers the first one**. This guide helps you find that thread and hold on to it until the defense.
 
+## See the idea first
+
+<p align="center">
+  <a href="video/one-question-one-answer.mp4"><img src="video/poster.jpg" alt="Watch the video: One question, one answer" width="80%"></a>
+</p>
+
+Three and a half minutes, from the question to the answer. [Topics and transcript](video/README.md).
+
 ## Follow the six steps
 
 <p align="center">
@@ -71,6 +79,7 @@ These pages are in Portuguese.
 | [`toolkit`](toolkit/README.md) | A map to fill in, a complete example and a final checklist |
 | [`template`](template) | The LaTeX template, ready for Overleaf |
 | [`slides`](slides/README.md) | The class *Writing Your Dissertation* |
+| [`video`](video/README.md) | The main ideas in three and a half minutes, with transcript |
 
 > [!IMPORTANT]
 > This guide does not replace the official rules. Confirm the template, the language, the deadlines and the defense rules on the [program page](https://inatel.br/mestrado-doutorado/) or with the program office.
