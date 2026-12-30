@@ -14,11 +14,9 @@ A dissertation is one question, fully explored. Every chapter hangs on the same 
 
 ## See the idea first
 
-<p align="center">
-  <a href="video/one-question-one-answer.mp4?raw=true"><img src="video/poster.jpg" alt="Download the video: One question, one answer" width="80%"></a>
-</p>
+https://github.com/user-attachments/assets/780048ae-5b55-4106-9201-b3fd00b63af9
 
-Three and a half minutes, from the question to the answer. Click the picture to download the video (7 MB). [Topics and transcript](video/README.md).
+Three and a half minutes, from the question to the answer. Turn on the sound in the player. [Topics and transcript](video/README.md).
 
 ## Follow the six steps
 
