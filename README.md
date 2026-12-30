@@ -30,6 +30,7 @@ A dissertation is one question, fully explored. Every chapter hangs on the same 
 | have a topic, but no question | [Plan](guide/01-plan.md) |
 | have results, but no text | [Write the chapters](guide/02-chapters.md) |
 | already have a paper | [Reuse your papers](guide/05-reusing-papers.md) |
+| want to turn your results into a paper | [Paper guide](https://github.com/BiaSabrina/scientific-methodology-guide) |
 | are fighting with LaTeX | [When something goes wrong](guide/03-template.md#39-when-something-goes-wrong) |
 | are preparing the doctoral qualification | [The qualification exam](guide/06-schedule-and-defense.md#62-the-qualification-exam-doctorate) |
 | have a defense date | [Plan backwards](guide/06-schedule-and-defense.md#63-plan-backwards-from-the-defense) |
@@ -73,6 +74,14 @@ These pages are in Portuguese.
 
 > [!IMPORTANT]
 > This guide does not replace the official rules. Confirm the template, the language, the deadlines and the defense rules on the [program page](https://inatel.br/mestrado-doutorado/) or with the program office.
+
+## The other guide
+
+<p align="center">
+  <a href="https://github.com/BiaSabrina/scientific-methodology-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/other-guide.svg"><img src="assets/light/other-guide.svg" alt="Need to write a paper too? Open the scientific paper guide" width="100%"></picture></a>
+</p>
+
+The [scientific paper guide](https://github.com/BiaSabrina/scientific-methodology-guide) has an IEEE paper starter for Overleaf, a complete example and a checklist.
 
 ---
 

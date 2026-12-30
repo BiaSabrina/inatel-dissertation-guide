@@ -10,6 +10,9 @@
 
 If you already have a paper, you have already started your dissertation. But do not staple your papers together.
 
+> [!TIP]
+> No paper yet? The [scientific paper guide](https://github.com/BiaSabrina/scientific-methodology-guide) shows how to write one in Overleaf, from the question to the submission.
+
 | Stapled | Integrated |
 |---|---|
 | Three introductions | One question for all papers |
